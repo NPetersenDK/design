@@ -24,8 +24,8 @@ Copy `design.css` into the app and link it before the app's own CSS. Do not edit
 Install from a tag:
 
 ```
-curl -o <install path> https://raw.githubusercontent.com/NPetersenDK/design/v1.6.0/design.css
-curl -o <install path> https://raw.githubusercontent.com/NPetersenDK/design/v1.6.0/design.js
+curl -o <install path> https://raw.githubusercontent.com/NPetersenDK/design/v1.6.1/design.css
+curl -o <install path> https://raw.githubusercontent.com/NPetersenDK/design/v1.6.1/design.js
 ```
 
 React apps copy the files they need from `react/` into `web/src/design/` the same way (see `react/README.md`).

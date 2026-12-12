@@ -383,7 +383,16 @@ MIIBszCCAVmgAwIBAgIUQ4b6cQ... (sample)
     <form method="dialog" class="row end"><button class="btn primary" value="ok">Close</button></form>
   </dialog>
   <div class="g-sub">Dropdown</div>
-  <div style="min-height:230px;display:flex;justify-content:flex-end">
+  <div style="min-height:230px;display:flex;justify-content:space-between;align-items:flex-start">
+    <nav class="nav">
+      <div class="dropdown">
+        <button class="nav-dropdown-toggle">Games <i class="fa-solid fa-caret-down"></i></button>
+        <div class="dropdown-menu">
+          <a class="dropdown-item" href="#overlays"><i class="fa-solid fa-map"></i> Maps</a>
+          <a class="dropdown-item" href="#overlays"><i class="fa-solid fa-film"></i> Demos</a>
+        </div>
+      </div>
+    </nav>
     <div class="dropdown">
       <button class="btn user-profile-button" id="dd-btn"><i class="fa-solid fa-user"></i> Hej Alex</button>
       <div class="dropdown-menu" id="dd-menu">

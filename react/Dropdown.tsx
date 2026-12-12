@@ -7,14 +7,17 @@ import type { ReactNode } from "react";
 export function Dropdown({
   label,
   navStyle = false,
+  align,
   className,
   children,
 }: {
   label: ReactNode;
   navStyle?: boolean;
+  align?: "left" | "right";
   className?: string;
   children: ReactNode;
 }) {
+  const menuAlign = align ?? (navStyle ? "left" : "right");
   const [open, setOpen] = useState(false);
   const ref = useRef<HTMLDivElement>(null);
   const triggerRef = useRef<HTMLButtonElement>(null);
@@ -56,7 +59,13 @@ export function Dropdown({
         {label} <i className="fa-solid fa-caret-down" aria-hidden="true" />
       </button>
       {open && (
-        <div className="dropdown-menu" id={menuId} role="menu" ref={menuRef} onClick={() => setOpen(false)}>
+        <div
+          className={menuAlign === "left" ? "dropdown-menu left" : "dropdown-menu"}
+          id={menuId}
+          role="menu"
+          ref={menuRef}
+          onClick={() => setOpen(false)}
+        >
           {children}
         </div>
       )}
